@@ -2,3 +2,21 @@
 
 # line 1360 of jar file
 item.nuclearcraft.thorium._232.name=Thorium-232 Préparé
+tile.nuclearcraft.fluid_quartz.name=Quartz Liquide
+fluid.quartz=Quartz Liquide
+tile.nuclearcraft.fluid_lapis.name=Lapis Liquide
+fluid.lapis=Lapis Liquide
+tile.nuclearcraft.fluid_diamond.name=Diamant Liquide
+fluid.diamond=Diamant Liquide
+tile.nuclearcraft.fluid_emerald.name=Émeraude Liquide
+fluid.emerald=Émeraude Liquide
+tile.nuclearcraft.fluid_unsweetened_chocolate.name=Chocolat Non Sucré Liquide
+fluid.unsweetened_chocolate=Chocolat Non Sucré Liquide
+tile.nuclearcraft.fluid_dark_chocolate.name=Chocolat Noir Liquide
+fluid.dark_chocolate=Chocolat Noir Liquide
+tile.nuclearcraft.fluid_milk_chocolate.name=Chocolat au Lait Liquide
+fluid.milk_chocolate=Chocolat au Lait Liquide
+tile.nuclearcraft.fluid_sugar.name=Sucre Liquide
+fluid.sugar=Sucre Liquide
+tile.nuclearcraft.fluid_gelatin.name=Gélatine Liquide
+fluid.gelatin=Gélatine Liquide
