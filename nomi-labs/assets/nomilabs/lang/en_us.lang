@@ -190,6 +190,10 @@ nomilabs.top.quantum_chest.cap=Item Capacity:
 nomilabs.top.properties.locked=§cLocked§r
 nomilabs.top.properties.voiding=§dVoiding Enabled§r
 
+nomilabs.gui.mte.circuit=Config
+nomilabs.gui.circuit_config.open=§7Shift-left-click to open selector§r
+nomilabs.gui.circuit_config.close=§7Shift-left-click to close selector§r
+
 nomilabs.gui.item_lock.tooltip.enabled=Item Locking Enabled
 nomilabs.gui.item_lock.tooltip.disabled=Item Locking Disabled
 
