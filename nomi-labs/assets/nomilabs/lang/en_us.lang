@@ -197,6 +197,8 @@ nomilabs.gui.circuit_config.close=§7Shift-left-click to close selector§r
 nomilabs.gui.item_lock.tooltip.enabled=Item Locking Enabled
 nomilabs.gui.item_lock.tooltip.disabled=Item Locking Disabled
 
+nomilabs.gui.stocking.refresh_time=Slot Refresh Time (Ticks)
+
 nomilabs.gui.recipes.tooltip.ct_recipe=CraftTweaker Created Recipe
 nomilabs.gui.recipes.tooltip.gs_recipe=GroovyScript Created Recipe
 
